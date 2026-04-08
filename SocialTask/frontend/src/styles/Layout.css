@@ -1,0 +1,19 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+}
+
+.layout-content {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--secondary-color);
+}
+
+@media (max-width: 768px) {
+  .layout {
+    height: auto;
+    min-height: 100vh;
+  }
+}

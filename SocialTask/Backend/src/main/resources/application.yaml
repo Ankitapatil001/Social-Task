@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Backend
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/socialdb
+    username: root
+    password: 1234
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+jwt:
+  secret: bXlfc3VwZXJfc2VjdXJlX2p3dF9rZXlfMjU2X2JpdHNfbG9uZ19zdHJvbmc=
